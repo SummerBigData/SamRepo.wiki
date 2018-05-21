@@ -6,14 +6,14 @@ First, we are tasked with creating a model using logistic regression to classify
 
 Below are the total accuracy of prediction of all models:
 
-`Total Accuracy for CG: 0.982200.
-Total Accuracy for LONG_SELF: 0.893000.
-Total Accuracy for SELF: 0.893000.
-Total Accuracy for BFGS_REG: 0.944600.
-Total Accuracy for LONG_SELF_REG: 0.874400.
-Total Accuracy for SELF_REG: 0.874400.
-Total Accuracy for CG_REG: 0.944600.
-Total Accuracy for BFGS: 0.973000.`
+* Total Accuracy for CG: 0.982200.
+* Total Accuracy for LONG_SELF: 0.893000.
+* Total Accuracy for SELF: 0.893000.
+* Total Accuracy for BFGS_REG: 0.944600.
+* Total Accuracy for LONG_SELF_REG: 0.874400.
+* Total Accuracy for SELF_REG: 0.874400.
+* Total Accuracy for CG_REG: 0.944600.
+* Total Accuracy for BFGS: 0.973000.
 
 As one can see, the most accurate method was CG (Convergent Gradient) with just over 98% accuracy!
 
