@@ -1,8 +1,6 @@
-Welcome to the CourseraExercise3-SL wiki!
-
 In this exercise, we are asked to classify the MNIST dataset which consists of 5000 20x20 grayscale images, each labeled 1-10. Here is a random image of each digit displayed:
 
-[[/images/examples.png|examples]]
+[[/images/c-ex3/examples.png|examples]]
 
 First, we are tasked with creating a model using logistic regression to classify these digits. Therefore, 10 different sets of weights must be learned to distinguish every digit. Four different methods of cost minimization we tested: Newton's method (as in exercise 5) exiting when cost converges (self), Newton's method exiting after 15 iterations (self_long), CG, and BFGS. Each of these methods was also tested with regularization. 
 
@@ -21,14 +19,14 @@ As one can see, the most accurate method was CG (Convergent Gradient) with just 
 
 I also plotted the bar charts displaying the accuracy of each model according to digit (the first plot has no regularization while the second does):
 
-[[/images/acc_unreg.png|acc_unreg]]
+[[/images/c-ex3/acc_unreg.png|acc_unreg]]
 
-[[/images/acc_reg.png|acc_reg]]
+[[/images/c-ex3/acc_reg.png|acc_reg]]
 
 It can be seen that the models I implemented myself had quite a bit of trouble classifying 5's for some reason.
 Next, for each model, I took the digit that it was the worst at classifying and plotted the first example of that digit that it incorrectly classified:
 
-[[/images/incorrect.png|incorrect]]
+[[/images/c-ex3/incorrect.png|incorrect]]
 
 Apparently, the most common mistake is to classify a 3 as a 5 or vice versa.
 
