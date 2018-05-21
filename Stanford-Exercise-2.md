@@ -1,5 +1,3 @@
-Welcome to the StanfordExercise2-SL wiki!
-
 This repository contains the code for exercise for the Stanford Machine Learning course. The data for this exercise consists of two arrays, each of 50 elements. The first array is the age in years of 50 people. The second is each of their corresponding heights in meters. The goal is to predict a new person's height based on their age using linear regression. Plotting the data:
 
 [[/images/ex2/data.png|data]]
