@@ -96,7 +96,7 @@ and for the predicted digit when the model is incorrect:
 
 I also calculated the most common false negative (the digit that each number was incorrectly classified as) for each digit:
 
-    (FP, Count)
+   (FN, Count)
 * n=0: (9, 5)
 * n=1: (8, 5)
 * n=2: (3, 7)
