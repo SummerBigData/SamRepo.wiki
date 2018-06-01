@@ -108,6 +108,6 @@ I also calculated the most common false negative (the digit that each number was
 * n=8: (3, 8)
 * n=9: (4, 19)
 
-and here is an example of one false positive for each digit:
+and here is an example of one false negative for each digit:
 
 [[/images/c-ex4/wrong_digits.png|wd]]
