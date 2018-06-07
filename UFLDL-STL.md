@@ -13,16 +13,16 @@ Here are five random examples of the final, decoded output of the SAE:
 After the SAE was trained, those activations were passed to a neural network with a softmax output layer. The network was trained on 10000 images, the model achieved 97.7% accuracy - better than the regular MLP trained on 60000! Here are the average and example accuracies for each digit:
 
 ***
-Accuracy for 0: 0.991837
+Accuracy for 0: 0.991837.  
 n = 0: 0.999768
 ***
-Accuracy for 1: 0.991189
+Accuracy for 1: 0.991189. 
 n = 1: 0.982038
 ***
-Accuracy for 2: 0.973837
+Accuracy for 2: 0.973837. 
 n = 2: 0.999499
 ***
-Accuracy for 3: 0.969307
+Accuracy for 3: 0.969307. 
 n = 3: 0.998334
 ***
 Accuracy for 4: 0.980652
